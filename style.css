@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a1a2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e0e0e0;
+}
+
+#game-container {
+  position: relative;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #00e676;
+  text-shadow: 0 0 10px rgba(0, 230, 118, 0.5);
+}
+
+#score-board {
+  display: flex;
+  justify-content: space-between;
+  width: 400px;
+  margin: 0 auto 10px;
+  font-size: 1.2rem;
+  padding: 8px 16px;
+  background: #16213e;
+  border-radius: 8px;
+}
+
+#score-board span {
+  color: #e0e0e0;
+}
+
+#score {
+  color: #00e676;
+  font-weight: bold;
+}
+
+#high-score {
+  color: #ffd600;
+  font-weight: bold;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+  border: 2px solid #00e676;
+  border-radius: 4px;
+  background: #0f3460;
+}
+
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+}
+
+#overlay.visible {
+  display: flex;
+}
+
+#overlay-content {
+  text-align: center;
+  padding: 40px;
+}
+
+#overlay-title {
+  font-size: 2rem;
+  color: #00e676;
+  margin-bottom: 16px;
+}
+
+#overlay-message {
+  font-size: 1rem;
+  margin-bottom: 24px;
+  line-height: 1.6;
+  color: #b0b0b0;
+}
+
+#start-btn {
+  padding: 12px 36px;
+  font-size: 1.1rem;
+  background: #00e676;
+  color: #1a1a2e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s, transform 0.1s;
+}
+
+#start-btn:hover {
+  background: #69f0ae;
+  transform: scale(1.05);
+}
+
+#start-btn:active {
+  transform: scale(0.97);
+}
